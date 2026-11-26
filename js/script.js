@@ -86,20 +86,22 @@ const RECOMMENDATIONS = {
     title: "Gift Set",
     mood: "Thoughtful & Simple",
     catalogueKey: "giftSet",
-    image: "assets/images/frida-luzia-a-25567.png",
-    imageAlt: "Opus One Gift Box Set Frida Luzia A 25567",
-    productFit: true,
+    image: "assets/images/recommendation-gift-set-floral-eid.webp",
+    imageAlt: "Opus One floral gift box set with printed decorative sleeve",
+    imageFit: "cover",
+    productFit: false,
     description: "Pilihan hadiah yang hangat dan personal, sesuai untuk keluarga, teman, atau lingkaran penerima yang lebih terbatas.",
     packaging: ["Box kardus coklat", "Box printed motif"],
-    verifiedExample: "Inspirasi produk terverifikasi: Opus One Gift Box Set Frida Luzia A 25567. Pilihan akhir dan ketersediaan untuk Natal dikonfirmasi oleh Opus One."
+    verifiedExample: "Contoh visual Gift Set dari Opus One. Pilihan produk, detail kemasan, dan ketersediaan untuk Natal dikonfirmasi langsung oleh tim Opus One."
   },
   hampersBox: {
     key: "hampersBox",
     title: "Hampers Box",
     mood: "Elegant & Generous",
     catalogueKey: "hampersBox",
-    image: "assets/images/bluebell-heirloom.jpg",
-    imageAlt: "Bluebell Heirloom tableware collection by Opus One",
+    image: "assets/images/recommendation-hampers-box-clear-acrylic.webp",
+    imageAlt: "Opus One tableware hampers arranged in a clear acrylic box with a wooden base",
+    imageFit: "contain",
     productFit: false,
     description: "Pilihan hadiah dengan tampilan lebih istimewa untuk keluarga, klien, mitra bisnis, maupun tim.",
     packaging: ["Box akrilik", "Box kayu kaca", "Box kayu tertutup"],
@@ -110,8 +112,9 @@ const RECOMMENDATIONS = {
     title: "Hampers Tinggi",
     mood: "Statement & Premium",
     catalogueKey: "hampersTinggi",
-    image: "assets/images/millefleur-de-verdaine.jpg",
-    imageAlt: "Millefleur de Verdaine tableware collection by Opus One",
+    image: "assets/images/recommendation-hampers-tinggi-woven-basket.webp",
+    imageAlt: "Opus One tall tableware hamper arranged in a woven basket with a yellow ribbon",
+    imageFit: "cover",
     productFit: false,
     description: "Pilihan hadiah premium dengan presentasi yang lebih menonjol untuk momen penting dan bentuk apresiasi istimewa.",
     packaging: ["Kemasan tinggi dengan tampilan premium", "Format akhir dikonfirmasi bersama Opus One"],
@@ -122,8 +125,9 @@ const RECOMMENDATIONS = {
     title: "Custom Corporate Hampers",
     mood: "Customized & Personalized",
     catalogueKey: "general",
-    image: "assets/images/evangeline-en-rouge.jpg",
-    imageAlt: "Evangeline en Rouge tableware collection by Opus One",
+    image: "assets/images/recommendation-special-collaboration-sucre.webp",
+    imageAlt: "Opus One and Sucre Pâtissier Christmas collaboration gift box",
+    imageFit: "cover",
     productFit: false,
     description: "Pilihan corporate gifting yang fleksibel dan dapat disesuaikan dengan penerima, jumlah hadiah, serta identitas perusahaan.",
     packaging: ["Box khusus", "Ukuran khusus", "Logo perusahaan"],
@@ -303,7 +307,7 @@ function renderRecommendation(primaryKey, alternativeKeys) {
     ? `<p class="verified-example">${primary.verifiedExample}</p>`
     : "";
   const alternatives = alternates.map((item) => `
-    <button class="alternative-card" type="button" data-alternative="${item.key}">
+    <button class="alternative-card" type="button" data-alternative="${item.key}" data-category="${item.key}">
       <img src="${item.image}" alt="" loading="lazy">
       <span><strong>${item.title}</strong><span>${item.mood}. Pilih sebagai arah hadiah utama Anda.</span></span>
     </button>
@@ -311,7 +315,7 @@ function renderRecommendation(primaryKey, alternativeKeys) {
 
   recommendationOutput.innerHTML = `
     <article class="recommendation-card">
-      <div class="recommendation-visual ${primary.productFit ? "product-fit" : ""}">
+      <div class="recommendation-visual ${primary.productFit ? "product-fit" : ""} ${primary.imageFit === "contain" ? "image-contain" : ""}" data-recommendation="${primary.key}">
         <img src="${primary.image}" alt="${primary.imageAlt}">
         <span class="recommendation-badge">${isTopMatch ? "Rekomendasi Utama" : "Pilihan Anda"}</span>
       </div>
@@ -557,19 +561,100 @@ function initializeSnow() {
   const snowLayer = document.getElementById("snowLayer");
   if (!snowLayer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  const flakeCount = window.matchMedia("(max-width: 820px)").matches ? 14 : 38;
+  const isMobile = window.matchMedia("(max-width: 820px)").matches;
+  const flakeCount = isMobile ? 28 : 72;
+  const snowSymbols = ["❄", "❅", "❆", "❄", "✧"];
+  const snowflakes = [];
+
   for (let index = 0; index < flakeCount; index += 1) {
     const flake = document.createElement("span");
+    const sizeCurve = Math.pow(Math.random(), 1.25);
     flake.className = "snowflake";
-    flake.textContent = index % 5 === 0 ? "✧" : "•";
+    flake.textContent = snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+    flake.setAttribute("aria-hidden", "true");
     flake.style.setProperty("--snow-left", `${Math.random() * 100}%`);
-    flake.style.setProperty("--snow-size", `${3 + Math.random() * 6}px`);
-    flake.style.setProperty("--snow-duration", `${10 + Math.random() * 13}s`);
-    flake.style.setProperty("--snow-delay", `${Math.random() * -22}s`);
-    flake.style.setProperty("--snow-drift", `${-50 + Math.random() * 100}px`);
-    flake.style.setProperty("--snow-opacity", `${0.28 + Math.random() * 0.58}`);
+    flake.style.setProperty("--snow-size", `${(isMobile ? 8 : 9) + sizeCurve * (isMobile ? 13 : 18)}px`);
+    flake.style.setProperty("--snow-duration", `${13 + Math.random() * 15}s`);
+    flake.style.setProperty("--snow-delay", `${Math.random() * -28}s`);
+    flake.style.setProperty("--snow-drift", `${-88 + Math.random() * 176}px`);
+    const rotation = 180 + Math.random() * 360;
+    flake.style.setProperty("--snow-rotation", `${rotation}deg`);
+    flake.style.setProperty("--snow-mid-rotation", `${rotation * 0.42}deg`);
+    flake.style.setProperty("--snow-opacity", `${0.34 + Math.random() * 0.54}`);
     snowLayer.appendChild(flake);
+    snowflakes.push(flake);
   }
+
+  // A gentle cursor breeze makes nearby flakes glide away from the pointer.
+  let pointerFrame = 0;
+  let latestPointerX = 0;
+  let latestPointerY = 0;
+  const clearSnowBreeze = () => {
+    snowflakes.forEach((flake) => {
+      flake.style.setProperty("--snow-push-x", "0px");
+      flake.style.setProperty("--snow-push-y", "0px");
+    });
+  };
+
+  if (!isMobile && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "touch") return;
+      latestPointerX = event.clientX;
+      latestPointerY = event.clientY;
+      if (pointerFrame) return;
+      pointerFrame = window.requestAnimationFrame(() => {
+        const pointerX = latestPointerX;
+        const pointerY = latestPointerY;
+        const radius = 170;
+        snowflakes.forEach((flake) => {
+          const rect = flake.getBoundingClientRect();
+          const dx = rect.left + rect.width / 2 - pointerX;
+          const dy = rect.top + rect.height / 2 - pointerY;
+          const distance = Math.hypot(dx, dy);
+          if (distance < radius && distance > 0) {
+            const influence = 1 - distance / radius;
+            const strength = influence * influence * 23;
+            flake.style.setProperty("--snow-push-x", `${(dx / distance) * strength}px`);
+            flake.style.setProperty("--snow-push-y", `${(dy / distance) * strength * 0.72}px`);
+          } else {
+            flake.style.setProperty("--snow-push-x", "0px");
+            flake.style.setProperty("--snow-push-y", "0px");
+          }
+        });
+        pointerFrame = 0;
+      });
+    }, { passive: true });
+
+    window.addEventListener("blur", clearSnowBreeze);
+    document.addEventListener("pointerleave", clearSnowBreeze);
+  }
+
+  // Small, short-lived snow sparkles appear where visitors tap or click.
+  let lastBurstAt = 0;
+  document.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0) return;
+    const now = Date.now();
+    if (now - lastBurstAt < 180) return;
+    lastBurstAt = now;
+
+    const burstCount = isMobile ? 5 : 8;
+    for (let index = 0; index < burstCount; index += 1) {
+      const particle = document.createElement("span");
+      const angle = (Math.PI * 2 * index / burstCount) + (Math.random() - 0.5) * 0.45;
+      const distance = 34 + Math.random() * 62;
+      particle.className = "snow-burst-flake";
+      particle.textContent = snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+      particle.setAttribute("aria-hidden", "true");
+      particle.style.setProperty("--burst-left", `${event.clientX}px`);
+      particle.style.setProperty("--burst-top", `${event.clientY}px`);
+      particle.style.setProperty("--burst-x", `${Math.cos(angle) * distance}px`);
+      particle.style.setProperty("--burst-y", `${Math.sin(angle) * distance}px`);
+      particle.style.setProperty("--burst-size", `${9 + Math.random() * 10}px`);
+      particle.style.setProperty("--burst-rotation", `${120 + Math.random() * 360}deg`);
+      snowLayer.appendChild(particle);
+      window.setTimeout(() => particle.remove(), 1050);
+    }
+  }, { passive: true });
 }
 
 initializeCatalogueButtons();

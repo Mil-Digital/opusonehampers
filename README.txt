@@ -14,6 +14,21 @@ No build step, database, backend, framework, or Lovable account is required.
 The experience uses only HTML, CSS, JavaScript, and local media assets.
 
 
+
+TYPOGRAPHY
+----------
+The landing page follows the supplied Opus One type guideline:
+- Headlines and subheadlines: Helvetica Now
+- Optional highlighted headline lines: Brightwall
+- Body text and interface labels: Poppins
+
+Poppins is loaded from Google Fonts and therefore requires an internet connection
+when the page is viewed. Helvetica Now and Brightwall are referenced by their
+font-family names and will render exactly when those fonts are installed or
+licensed on the visitor's device. This ZIP does not include proprietary font
+files. If the page must render those two faces identically on every device, add
+licensed webfont files and configure @font-face in css/style.css.
+
 WHAT IS INCLUDED
 ----------------
 - Responsive one-page Christmas gifting experience
@@ -23,7 +38,7 @@ WHAT IS INCLUDED
 - Complete catalogue navigation with four category panels
 - Corporate gifting section
 - Centralized catalogue/PDF configuration
-- Locally stored, official Opus One imagery
+- Locally stored Opus One imagery and supplied corporate-client logos
 - User-initiated, looped Christmas music with mute control
 - No forced autoplay and no personal-data collection
 
@@ -152,9 +167,86 @@ FILE MAP
 index.html                         Main website
 css/style.css                      Visual design and responsive styles
 js/script.js                       Configuration, quiz, recommendations, links
-assets/images/                     Local official Opus One imagery
+assets/images/                     Local Opus One imagery and supplied client logos
 assets/audio/                      Local instrumental audio
 assets/documents/                  Optional local PDF catalogues
 assets/icons/                      Optional local icon assets
 README.txt                         This guide
 
+
+REVISION NOTE — 26 NOVEMBER 2026 (QUIZ RECOMMENDATION VISUALS)
+--------------------------------------------------------------
+- Updated the four recommendation image assets to the latest supplied Opus One
+  visual references: Floral Eid Gift Box (Gift Set), clear acrylic hamper box,
+  woven basket hamper (Hampers Tinggi), and Opus One x Sucre Pâtissier
+  collaboration gift box (the current custom/corporate recommendation slot).
+- The Hampers Box landscape image uses a contain treatment so the acrylic box
+  remains fully visible in the taller recommendation panel.
+- Reworded the Gift Set visual note to remove its previous Frida Luzia product
+  reference, which no longer matched the selected recommendation photograph.
+- Recommendation scoring, quiz steps, WhatsApp summary, and catalogue actions
+  remain unchanged.
+
+
+COLOR DIRECTION (V11)
+---------------------
+The landing page uses an Opus One navy-first palette. Deep navy is the dominant
+background across the experience, catalogue, recommendation, ordering, FAQ,
+and footer sections. The former cream/beige surfaces have been shifted to
+layered navy-blue card tones. Warm gold remains the principal accent, while
+white backgrounds are retained selectively behind product photography and
+corporate logos for image clarity.
+
+
+SNOWFALL INTERACTION (V12)
+-------------------------
+- Snow particles are larger and more varied, using several snowflake glyphs.
+- Desktop snowfall has a denser particle field; mobile uses a lighter particle count.
+- On devices with a precise pointer, nearby flakes gently drift away from the cursor
+  like a soft breeze.
+- Taps and clicks trigger a short sparkle burst at the interaction point.
+- The snowfall remains decorative and never intercepts page interactions.
+- The existing prefers-reduced-motion setting continues to disable the effect.
+
+MOBILE REFINEMENT (V14)
+----------------------
+- Added a dedicated phone/tablet styling pass without changing desktop layout rules.
+- Adjusted hero type scale, image overlap, button layout, section spacing, and
+  touch-friendly interaction targets for narrow screens.
+- Tuned the four category feature images to their supplied aspect ratios so the
+  hampers box and tall hampers photographs retain their full compositions.
+- Matched quiz recommendation image frames to each recommendation category and
+  kept the landscape Hampers Box recommendation photograph fully visible.
+- Made the Cara Order steps more compact with a horizontal icon-and-copy layout.
+- Refined the client-logo marquee sizing and speed, FAQ controls, floating music
+  control, footer spacing, and quiz dialog scrolling for mobile browsers.
+- Added safe-area spacing for devices with display cutouts and home indicators.
+- All additions are scoped to tablet/phone media queries; desktop composition
+  and quiz scoring are unchanged.
+
+MOBILE HERO IMAGE UPDATE (V15)
+------------------------------
+- On tablet and phone widths, the main hero image is displayed as a rounded
+  editorial photo card instead of the tall arched shape used on desktop.
+- The second wooden-box photograph is shown as a small rounded inset near the
+  upper-right corner of the main photograph, making the composition less busy.
+- The mobile hero image spacing and proportions are tuned for common and narrow
+  phone screens.
+- The desktop hero composition is unchanged.
+
+
+V16 — MOBILE ART DIRECTION (26 NOVEMBER 2026)
+--------------------------------------------
+- Reworked the mobile visual language to feel like a responsive adaptation of
+  the approved desktop design, rather than a separate app-like interface.
+- Restored the desktop hero's arched main photograph and overlapping circular
+  secondary image on phones, with a tighter asymmetrical composition.
+- Kept editorial typography, navy/gold surfaces, hairline borders, and squared
+  feature panels across mobile sections.
+- Turned the gifting journey into a swipeable horizontal set of desktop-style
+  cards; recommendation remains a single premium image-and-copy panel.
+- Refined catalogue feature framing, What's Inside packaging cards, corporate
+  gifting cards, partner marquee, two-by-two order steps, FAQ, closing CTA, and
+  footer for touch screens.
+- Added smaller-phone fallbacks for narrow widths; all V16 rules are scoped to
+  max-width media queries so desktop styling is unchanged.

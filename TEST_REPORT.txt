@@ -123,3 +123,212 @@ REVISION CHECKS
 - Automated interactive browser screenshots could not be completed in this
   environment because the browser runtime blocked local-page navigation;
   visual device testing remains recommended before public deployment.
+
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (CORPORATE GIFTING IMAGE)
+
+UPDATED
+- Replaced the Corporate Gifting feature image with the supplied four-box
+  wooden hamper photograph.
+- Kept the full landscape photo visible without cropping the four hampers;
+  a softened photo fill is used behind it in the taller desktop panel.
+- Set tablet and mobile Corporate Gifting image panels to a 16:9 ratio.
+- Preserved Corporate Gifting copy, cards, customization details, CTA, and
+  all other page sections and interactions.
+
+REVISION CHECKS
+- Corporate Gifting image source points to the new local asset.
+- New image asset is included in the ZIP package.
+- Existing catalogue images, HTML, CSS, JavaScript, and audio assets retained.
+
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (PARTNERS, ORDER FLOW & FAQ)
+
+UPDATED
+- Added a corporate partner portfolio section featuring only BCA, BNI, and Hotel Indigo.
+- Partner wordmarks are presented simply as typography and move continuously from right to left in a looping marquee.
+- Added a four-step Cara Order section using inline line icons instead of photographs.
+- Added a seven-question FAQ accordion section before the closing CTA.
+- Updated the early-bird FAQ answer to reflect that the referenced period ended on 20 November 2026 and direct visitors to the admin for current offers.
+
+REVISION CHECKS
+- JavaScript syntax check: passed.
+- HTML parser check: passed.
+- CSS stylesheet parse check: passed.
+- Duplicate HTML IDs: none.
+- Expected new section order (Corporate Gifting → Partners → Cara Order → FAQ → Closing): passed.
+- Partner names: BCA, BNI, Hotel Indigo.
+- Order-step count: 4.
+- FAQ item count: 7.
+- All local image, stylesheet, and script references resolve.
+- Reduced-motion styling disables the marquee animation and hides its duplicate track.
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (QUIZ RECOMMENDATION PHOTOS)
+
+UPDATED
+- Replaced the quiz recommendation visual for Gift Set with the supplied Floral
+  Eid Gift Box image.
+- Replaced the Hampers Box recommendation visual with the supplied clear
+  acrylic hamper image; the full landscape photograph is contained in its
+  recommendation panel to avoid cutting off the product.
+- Replaced the Hampers Tinggi recommendation visual with the supplied woven
+  basket hamper image.
+- Replaced the image in the existing Custom Corporate Hampers recommendation
+  slot with the supplied Opus One x Sucre Pâtissier Special Collaboration
+  photograph.
+- Updated the Gift Set visual note so it no longer names the previous Frida
+  Luzia product image.
+- Added optimized local WebP assets; all images remain bundled in the ZIP.
+
+REVISION CHECKS
+- JavaScript syntax check: passed.
+- CSS parser check: passed.
+- HTML parser check: passed.
+- All four recommendation image paths resolve to local assets.
+- Both the primary recommendation and alternative cards use the same updated
+  recommendation image mapping.
+- Quiz scoring, quiz answer flow, and WhatsApp message construction unchanged.
+- Interactive browser/visual regression was attempted, but Chromium navigation
+  to the local preview was blocked by the environment's administrator policy;
+  browser-level visual confirmation remains recommended before deployment.
+
+
+TYPOGRAPHY UPDATE (V10)
+-----------------------
+- Headline and subheadline font stack changed to Helvetica Now with system fallbacks.
+- Highlighted optional headline lines use Brightwall with script fallbacks.
+- Body copy and interface typography use Poppins via Google Fonts with local fallbacks.
+- Added a README note about external font loading and the requirement for licensed
+  Helvetica Now/Brightwall webfont files for guaranteed cross-device fidelity.
+
+V10 STATIC VALIDATION
+---------------------
+- JavaScript syntax checked with Node.js: passed.
+- CSS brace balance and typography token declarations: passed.
+- HTML and CSS local asset references: passed.
+- Existing quiz recommendation logic and content files carried forward from V9 unchanged.
+
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (NAVY-FIRST COLOR DIRECTION)
+------------------------------------------------------------------
+UPDATED
+- Shifted the landing page to a navy-first color direction, making deep navy
+  the dominant surface color instead of cream and beige.
+- Recolored the gifting journey, quiz recommendation, catalogue, category
+  information cards, ordering steps, FAQ cards, quiz dialog, and footer with
+  layered navy-blue tones.
+- Retained warm gold as the brand accent and kept white image canvases where
+  needed for product cutout photography and supplied client logos.
+- Updated foreground text, muted copy, borders, selected quiz states, and
+  button treatments for contrast on the darker surfaces.
+- Updated the browser theme-color metadata to the new deep navy base.
+- No content, quiz scoring, recommendation mapping, links, or interactions changed.
+
+REVISION CHECKS
+- JavaScript syntax check: passed.
+- HTML parser check: passed.
+- CSS stylesheet parser check: passed with zero parse errors.
+- Color-theme selectors verified for experience, recommendation, catalogue,
+  order, FAQ, quiz dialog, and footer surfaces.
+- Full browser screenshot/visual regression could not be completed because
+  Chromium stalled during startup in this environment; final visual review in
+  a regular browser is recommended before public deployment.
+
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (INTERACTIVE SNOWFALL — V12)
+------------------------------------------------------------------
+UPDATED
+- Increased the ambient snowfall from 38 to 72 flakes on desktop and from 14 to
+  28 on mobile.
+- Replaced tiny dot particles with a mix of larger snowflake and sparkle glyphs.
+- Added varied particle sizes, opacity, falling speeds, sideways drift, and rotation.
+- Added a gentle cursor-breeze response: nearby flakes glide away from the pointer.
+- Added short-lived snow sparkle bursts on taps and clicks.
+- Kept the snowfall layer pointer-transparent so links, buttons, quiz controls, and
+  other page interactions remain usable.
+- Preserved reduced-motion behavior; the snow effect stays disabled for visitors
+  who request reduced motion.
+
+REVISION CHECKS
+- JavaScript syntax check with Node.js: passed.
+- CSS stylesheet parse with tinycss2: passed with zero top-level parse errors.
+- Snow initialization count and responsive breakpoint: verified in source.
+- Pointer response is requestAnimationFrame-throttled and uses latest pointer
+  coordinates to avoid queuing redundant layout work.
+- Burst particles self-remove after their animation.
+- Interactive browser testing was attempted, but Chromium navigation to the local
+  preview was blocked by the environment's administrator policy; visual review in
+  a regular browser is recommended before deployment.
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (MOBILE REFINEMENT — V14)
+----------------------------------------------------------------
+UPDATED
+- Added a final mobile/tablet-only style pass; desktop layout rules were not changed.
+- Refined mobile hero spacing, type sizing, CTA stacking, photo overlap, and section rhythm.
+- Set category feature photo proportions by category (square Gift Set, landscape
+  Hampers Box, wide Hampers Tinggi, and portrait Special Collaboration) so key
+  products are less likely to be cropped on phone screens.
+- Added recommendation category data attributes and responsive image ratios so
+  quiz-result photos follow their own compositions; no scoring or answer logic changed.
+- Reworked mobile Cara Order cards into compact icon-and-copy rows.
+- Tuned partner marquee sizing/speed, FAQ button and accordion touch targets,
+  safe-area insets, floating music button spacing, and quiz dialog scrolling.
+
+REVISION CHECKS
+- JavaScript syntax check with Node.js: passed.
+- CSS parse check with tinycss2: passed with zero rule/declaration errors.
+- HTML parse check: passed; no duplicate IDs.
+- All local HTML asset references resolve.
+- Recommendation image category data attributes match the CSS responsive selectors.
+- New responsive category image selectors cover all four catalogue tabs.
+- Desktop layout declarations were not altered; new layout rules are inside
+  max-width media queries only.
+- Headless Chromium mobile screenshot attempt timed out during browser startup;
+  device visual regression remains recommended in a normal browser or on a phone.
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (MOBILE HERO IMAGE COMPOSITION — V15)
+----------------------------------------------------------------------------
+UPDATED
+- Reworked only the tablet/phone hero image composition; desktop hero styles remain unchanged.
+- Replaced the tall arched mobile hero image treatment with a clean, rounded editorial photo card.
+- Set the main mobile image to a controlled landscape-like crop with a subtle border and softer shadow.
+- Reduced the secondary wooden-box image to a compact rounded-square inset and moved it to the upper-right of the main photograph, away from the main product focal area.
+- Removed the mobile hero photo caption to reduce visual clutter and preserve breathing room.
+- Tuned hero image width, proportions, and spacing for tablet, common phone, and narrow-phone breakpoints.
+- Preserved the supplied hero photographs, desktop composition, content, quiz logic, and all interactions.
+
+REVISION CHECKS
+- JavaScript syntax check: passed.
+- CSS stylesheet parse check: passed with zero parse errors.
+- HTML parser check: passed.
+- All referenced local image, stylesheet, script, and audio assets resolve.
+- New hero image composition rules are scoped to max-width: 820px, 560px, and 390px media queries; desktop styles are not changed.
+- Interactive browser screenshot could not be completed because local browser navigation returned ERR_BLOCKED_BY_ADMINISTRATOR; final visual review on a phone is recommended before deployment.
+
+
+REVISION ADDENDUM — 26 NOVEMBER 2026 (MOBILE ART DIRECTION — V16)
+------------------------------------------------------------------
+UPDATED
+- Reworked phone/tablet styling to carry the desktop editorial visual language
+  into responsive layouts: navy/gold palette, image framing, hairline borders,
+  and structured card layouts.
+- Reintroduced the hero's desktop arch-shaped main image with an overlapping
+  circular secondary product image on mobile; desktop rules remain untouched.
+- Converted the gifting journey into a horizontal swipe-card row, retained the
+  recommendation's image/copy hierarchy, and refined two-column alternatives.
+- Refined catalogue imagery and category information panels, packaging cards,
+  Corporate Gifting cards, partner marquee, Cara Order grid, FAQ accordion,
+  closing CTA, footer, and quiz dialog for touch screens.
+- Added narrow-screen layout fallbacks for buttons, occasion cards, order steps,
+  and recommendation alternatives.
+- All new CSS is limited to max-width 820px, 560px, and 380px breakpoints.
+
+REVISION CHECKS
+- CSS parsed with tinycss2 and HTML parsed with BeautifulSoup.
+- JavaScript syntax checked with Node.js.
+- Duplicate HTML IDs and broken local file references checked.
+- No desktop CSS declarations were modified; V16 rules are appended in scoped
+  mobile/tablet media queries only.
+- Headless Chromium preview remains unavailable in this environment because
+  navigation is blocked with ERR_BLOCKED_BY_ADMINISTRATOR; live device visual
+  confirmation is recommended before deployment.
