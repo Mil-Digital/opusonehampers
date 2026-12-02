@@ -152,3 +152,10 @@ V33 VALIDATION
 - HTML parsed successfully; JavaScript syntax checked; CSS parsed with tinycss2.
 - Updated transparent artwork checked for non-empty alpha bounds.
 - ZIP archive integrity checked after packaging.
+
+
+V34 LINK UPDATE
+- View Full Catalogue -> Google Drive catalogue link (new tab).
+- Discuss Corporate Gifting -> Google Drive corporate gifting link (new tab).
+- Explore Catalogue -> same Google Drive corporate gifting link (new tab).
+- All three destinations use rel=noopener noreferrer.
