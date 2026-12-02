@@ -159,3 +159,19 @@ V34 LINK UPDATE
 - Discuss Corporate Gifting -> Google Drive corporate gifting link (new tab).
 - Explore Catalogue -> same Google Drive corporate gifting link (new tab).
 - All three destinations use rel=noopener noreferrer.
+
+
+V35 WHATSAPP CTA UPDATE
+-----------------------
+- Changed the Discuss Corporate Gifting button from the Google Drive destination to WhatsApp for +62 811-2340-951 (normalized to 628112340951).
+- Added a prefilled Indonesian message asking about Corporate Gifting options, custom box/branding, and the ordering process.
+- Kept the button label, visual styling, new-tab behavior, and all other destinations unchanged.
+
+V35 VALIDATION
+--------------
+- Confirmed exactly one Discuss Corporate Gifting CTA points to the expected wa.me URL.
+- Confirmed the two other V34 Drive button destinations remain unchanged.
+- HTML structure parsed successfully.
+- JavaScript syntax checked successfully.
+- CSS parsed successfully.
+- ZIP archive integrity checked after packaging.
