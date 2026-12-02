@@ -1,334 +1,154 @@
-OPUS ONE CHRISTMAS GIFTING — TEST REPORT
-Test date: 19 November 2026
+Opus One Christmas Gifting — V27 update
 
-PASSED — Browser behavior
-- Website loaded from a local static server with no console warnings or errors.
-- Five-step quiz opened, advanced, went back, completed, and reopened for retake.
-- Corporate answer path returned Custom Corporate Hampers as the primary match.
-- Alternative recommendation selection updated the primary result.
-- Catalogue tabs switched between all four category panels.
-- Music started only after a click, looped, and paused from the same control.
-- Mobile navigation opened and closed.
+Changes in V26:
+- Updated the Hampers Box quiz recommendation image to fill the full left visual panel, matching the full-bleed image treatment used by the other recommendation categories.
+- Removed the contain/padding treatment for the Hampers Box recommendation only; its photo now uses centered cover behavior.
+- Gave the Hampers Box desktop recommendation image column slightly more width to reduce cropping.
+- Set the mobile recommendation image panel to the source photo's 3:2 landscape ratio so the full gift presentation remains easier to see without blank bars.
+- Kept the source photo, alt text, recommendation copy, scoring, alternatives, and all other interactions unchanged.
 
-PASSED — Recommendation engine branch checks
-- Gift Set
-- Hampers Box
-- Hampers Tinggi
-- Custom Corporate Hampers
-
-PASSED — Link and configuration checks
-- WhatsApp quiz summary contains recipient, occasion, quantity, style,
-  packaging preference, and selected recommendation.
-- Official general Christmas catalogue destination is configured.
-- Unverified category PDF destinations remain null and use WhatsApp fallback.
-- All local HTML image, stylesheet, script, and audio references resolve.
-
-PASSED — Responsive checks
-- Desktop viewport: 1440 × 900
-- Mobile viewport: 390 × 844
-- Full mobile quiz view and desktop hero were visually inspected.
-
-PASSED — Package checks
-- JavaScript syntax check completed.
-- No TODO, lorem ipsum, placeholder, or example.com content remains.
-- ZIP inventory verified after packaging.
-
-External WhatsApp and catalogue buttons were verified by configuration and URL
-construction without sending a message or altering an external account.
+Validation performed:
+- HTML structure parsed successfully.
+- JavaScript syntax checked successfully.
+- CSS parsed successfully.
+- Local HTML/CSS/image/font/audio/document references checked; no missing local assets.
+- ZIP archive integrity checked.
+- Browser visual preview was attempted but local-page navigation was blocked by the test environment; no browser visual QA is claimed.
 
 
-REVISION ADDENDUM — 19 NOVEMBER 2026
-
-UPDATED
-- Main descriptive copy and quiz interface changed to Indonesian; key section and
-  category titles remain in English.
-- Three gifting journey cards now include individual line illustrations.
-- Gift Set and Hampers Box packaging choices have descriptive comparisons.
-- Hampers Tinggi and Special Collaborations now explain their distinct direction
-  and note that specific contents are confirmed by Opus One.
-- Corporate gifting occasions are presented as four descriptive cards.
-- Subtle falling-snow animation added, with reduced-motion support.
-
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- HTML parser check: passed.
-- Local image, stylesheet, script, and audio references: passed.
-- Catalogue tab/panel matching: passed.
-- Expected journey and corporate card counts: passed.
-- A full interactive browser regression test was not completed for this revision.
-
-REVISION ADDENDUM — 19 NOVEMBER 2026 (CATEGORY LAYOUT & NAVIGATION)
-
-UPDATED
-- Removed the entire fixed top navigation bar.
-- Preserved the Christmas music control as a compact floating button.
-- Standardized the four category sections to the same sequence:
-  category feature image and description, What's Inside and format options,
-  followed by a visual collection/product inspiration gallery.
-- Added Gift Set examples using the four Frida Luzia Gift Box Set assets and
-  retained their existing official product links.
-- Added Bluebell Heirloom and Springtide Reverie as Hampers Box inspiration.
-- Added Millefleur de Verdaine and Evangeline en Rouge as Hampers Tinggi
-  inspiration.
-- Added photo-led collection inspiration for Special Collaborations while
-  clarifying that these are visual references, not confirmed collaboration
-  package contents.
-- Kept existing catalogue tabs, quiz, WhatsApp actions, music playback, and
-  falling-snow behavior.
-
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- HTML parser check: passed.
-- Four category panels each contain one feature image, one What's Inside
-  section, and a product/collection gallery.
-- Product/collection image count: Gift Set 4, Hampers Box 2,
-  Hampers Tinggi 2, Special Collaborations 2.
-- Packaging/format card count: Gift Set 2, Hampers Box 3,
-  Hampers Tinggi 2, Special Collaborations 3.
-- All local image references resolve.
-- Top navigation markup and its JavaScript handlers removed.
-- Music button remains present with its original ID for playback controls.
-- Automated full browser screenshot was attempted but Chromium did not finish
-  startup in this environment; visual browser regression remains unverified.
-
-REVISION ADDENDUM — 19 NOVEMBER 2026 (MOBILE-FIRST OPTIMIZATION)
-
-UPDATED
-- Refined hero spacing, typography, image composition, and CTA sizing for phone
-  screens while retaining the desktop hero layout.
-- Adjusted gifting journey cards and section spacing for a clearer single-column
-  mobile reading flow.
-- Reworked recommendation results, action buttons, and alternative cards for
-  narrow screens.
-- Made the four catalogue tabs horizontally scrollable with touch-friendly
-  targets and scroll snapping.
-- Tuned category feature images, What's Inside cards, packaging descriptions,
-  and product inspiration galleries for small screens.
-- Kept product galleries in two columns on common phone widths, then switched
-  to one column on extra-narrow screens.
-- Reworked Corporate Gifting cards, customization details, and CTAs for mobile.
-- Added mobile-safe spacing for the floating music control, toast, footer, and
-  full-screen quiz, including safe-area insets.
-- Reduced the number of animated snow particles on mobile for lighter rendering.
-- Desktop styles remain in place above the mobile breakpoints.
-
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- CSS parser check: passed with zero top-level parse errors.
-- HTML parser check: passed.
-- Viewport meta tag: present and configured for device width.
-- Four catalogue panels and all category feature images: present.
-- Top navigation markup: absent; floating music control: present.
-- All local image, stylesheet, script, and audio references: resolve.
-- Automated interactive browser screenshots could not be completed in this
-  environment because the browser runtime blocked local-page navigation;
-  visual device testing remains recommended before public deployment.
+Changes in V27:
+- Removed the Gift Set "Contoh visual" note panel from quiz recommendation results, including its text, background, border accent, and spacing.
+- Removed the now-unused verified-example renderer and styles.
+- Kept recommendation descriptions, packaging options, action buttons, scoring, and all other category content unchanged.
 
 
-REVISION ADDENDUM — 26 NOVEMBER 2026 (CORPORATE GIFTING IMAGE)
-
-UPDATED
-- Replaced the Corporate Gifting feature image with the supplied four-box
-  wooden hamper photograph.
-- Kept the full landscape photo visible without cropping the four hampers;
-  a softened photo fill is used behind it in the taller desktop panel.
-- Set tablet and mobile Corporate Gifting image panels to a 16:9 ratio.
-- Preserved Corporate Gifting copy, cards, customization details, CTA, and
-  all other page sections and interactions.
-
-REVISION CHECKS
-- Corporate Gifting image source points to the new local asset.
-- New image asset is included in the ZIP package.
-- Existing catalogue images, HTML, CSS, JavaScript, and audio assets retained.
+Changes in V28:
+- Reworked all visible landing-page copy toward Opus One's Chic, Classy, and
+  Caring positioning.
+- Standardized English for headlines and action buttons, with Indonesian for
+  explanatory content, quiz choices, FAQ answers, and customer guidance.
+- Updated quiz question labels, recommendation messages, alternative cards,
+  WhatsApp templates, music control labels, catalogue CTAs, Corporate Gifting,
+  Cara Order, FAQ, closing, metadata, and footer copy.
+- Removed the expired early-bird date from the FAQ and replaced it with a
+  neutral prompt to confirm current offers with the Opus One team.
 
 
-REVISION ADDENDUM — 26 NOVEMBER 2026 (PARTNERS, ORDER FLOW & FAQ)
+V28 COPYWRITING REVIEW — 30 NOVEMBER 2026
+---------------------------------------
+- Reworked all user-facing copy across the hero, gifting journey, catalogue,
+  category details, Corporate Gifting, corporate partner section, How to Order,
+  FAQ, closing section, footer, music toggle, quiz, recommendation result, and
+  WhatsApp inquiry templates.
+- English is used for headlines, section titles, and action buttons; Indonesian
+  is used for explanations, quiz options, FAQ answers, and customer guidance.
+- The wording follows the official Opus One themes of warm, colorful homes,
+  curated tableware and home living, and the values Chic, Caring, and Classy.
+- Replaced the expired early-bird date with neutral wording directing visitors
+  to the Opus One team for current offers.
+- Instagram post contents could not be fetched; accessible official website and
+  link-in-bio copy were used as primary written references.
 
-UPDATED
-- Added a corporate partner portfolio section featuring only BCA, BNI, and Hotel Indigo.
-- Partner wordmarks are presented simply as typography and move continuously from right to left in a looping marquee.
-- Added a four-step Cara Order section using inline line icons instead of photographs.
-- Added a seven-question FAQ accordion section before the closing CTA.
-- Updated the early-bird FAQ answer to reflect that the referenced period ended on 20 November 2026 and direct visitors to the admin for current offers.
+V28 VALIDATION
+--------------
+- HTML parsed successfully.
+- JavaScript syntax checked successfully with Node.js.
+- CSS stylesheet parsed successfully with zero parser errors.
+- Local image, font, audio, CSS, and JavaScript references checked.
+- ZIP archive integrity checked after packaging.
 
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- HTML parser check: passed.
-- CSS stylesheet parse check: passed.
-- Duplicate HTML IDs: none.
-- Expected new section order (Corporate Gifting → Partners → Cara Order → FAQ → Closing): passed.
-- Partner names: BCA, BNI, Hotel Indigo.
-- Order-step count: 4.
-- FAQ item count: 7.
-- All local image, stylesheet, and script references resolve.
-- Reduced-motion styling disables the marquee animation and hides its duplicate track.
+Changes in V29:
+- Removed unsupported ordering-quantity claims from the customer-facing copy.
+- Updated the How to Order introduction to invite customers to discuss their order details with the Opus One team.
+- Replaced the minimum-order FAQ with a neutral question about ordering terms and an answer explaining that details depend on product, packaging, and customer needs.
+- Did not introduce any replacement quantity claim.
 
-REVISION ADDENDUM — 26 NOVEMBER 2026 (QUIZ RECOMMENDATION PHOTOS)
-
-UPDATED
-- Replaced the quiz recommendation visual for Gift Set with the supplied Floral
-  Eid Gift Box image.
-- Replaced the Hampers Box recommendation visual with the supplied clear
-  acrylic hamper image; the full landscape photograph is contained in its
-  recommendation panel to avoid cutting off the product.
-- Replaced the Hampers Tinggi recommendation visual with the supplied woven
-  basket hamper image.
-- Replaced the image in the existing Custom Corporate Hampers recommendation
-  slot with the supplied Opus One x Sucre Pâtissier Special Collaboration
-  photograph.
-- Updated the Gift Set visual note so it no longer names the previous Frida
-  Luzia product image.
-- Added optimized local WebP assets; all images remain bundled in the ZIP.
-
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- CSS parser check: passed.
-- HTML parser check: passed.
-- All four recommendation image paths resolve to local assets.
-- Both the primary recommendation and alternative cards use the same updated
-  recommendation image mapping.
-- Quiz scoring, quiz answer flow, and WhatsApp message construction unchanged.
-- Interactive browser/visual regression was attempted, but Chromium navigation
-  to the local preview was blocked by the environment's administrator policy;
-  browser-level visual confirmation remains recommended before deployment.
+V29 VALIDATION
+--------------
+- Scanned customer-facing text for unsupported quantity thresholds; none remain.
+- HTML structure parsed successfully.
+- JavaScript syntax checked successfully with Node.js.
+- CSS stylesheet parsed successfully.
+- Local asset references checked.
+- ZIP archive integrity checked after packaging.
 
 
-TYPOGRAPHY UPDATE (V10)
------------------------
-- Headline and subheadline font stack changed to Helvetica Now with system fallbacks.
-- Highlighted optional headline lines use Brightwall with script fallbacks.
-- Body copy and interface typography use Poppins via Google Fonts with local fallbacks.
-- Added a README note about external font loading and the requirement for licensed
-  Helvetica Now/Brightwall webfont files for guaranteed cross-device fidelity.
+Changes in V30:
+- Used V29 as the source master.
+- Added the 20 newly supplied partner logo images to the existing corporate-partner marquee.
+- Preserved the original three logos (BCA, BNI, and Hotel Indigo), existing single-row white logo-card treatment, ordering direction, and continuous duplicate-track marquee structure.
+- Duplicated the full 23-logo sequence in the aria-hidden track so the animation loops without a visual gap.
+- Adjusted marquee duration proportionally to the longer logo sequence to preserve a calm, continuous leftward movement rather than speeding up with the extra logos.
+- No partner-logo artwork was redrawn or restyled; the uploaded image files are included as supplied.
 
-V10 STATIC VALIDATION
----------------------
-- JavaScript syntax checked with Node.js: passed.
-- CSS brace balance and typography token declarations: passed.
-- HTML and CSS local asset references: passed.
-- Existing quiz recommendation logic and content files carried forward from V9 unchanged.
-
-
-REVISION ADDENDUM — 26 NOVEMBER 2026 (NAVY-FIRST COLOR DIRECTION)
-------------------------------------------------------------------
-UPDATED
-- Shifted the landing page to a navy-first color direction, making deep navy
-  the dominant surface color instead of cream and beige.
-- Recolored the gifting journey, quiz recommendation, catalogue, category
-  information cards, ordering steps, FAQ cards, quiz dialog, and footer with
-  layered navy-blue tones.
-- Retained warm gold as the brand accent and kept white image canvases where
-  needed for product cutout photography and supplied client logos.
-- Updated foreground text, muted copy, borders, selected quiz states, and
-  button treatments for contrast on the darker surfaces.
-- Updated the browser theme-color metadata to the new deep navy base.
-- No content, quiz scoring, recommendation mapping, links, or interactions changed.
-
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- HTML parser check: passed.
-- CSS stylesheet parser check: passed with zero parse errors.
-- Color-theme selectors verified for experience, recommendation, catalogue,
-  order, FAQ, quiz dialog, and footer surfaces.
-- Full browser screenshot/visual regression could not be completed because
-  Chromium stalled during startup in this environment; final visual review in
-  a regular browser is recommended before public deployment.
+V30 VALIDATION
+---------------
+- Confirmed 23 unique logos in the visible track and 23 matching logos in the duplicated aria-hidden track.
+- Checked every local logo image reference; no missing logo assets.
+- HTML parsed successfully.
+- JavaScript syntax checked successfully with Node.js.
+- CSS parsed successfully.
+- ZIP archive integrity checked after packaging.
+- Browser visual preview could not be run because the Playwright Chromium executable is unavailable in the test environment; no browser visual QA is claimed.
 
 
-REVISION ADDENDUM — 26 NOVEMBER 2026 (INTERACTIVE SNOWFALL — V12)
-------------------------------------------------------------------
-UPDATED
-- Increased the ambient snowfall from 38 to 72 flakes on desktop and from 14 to
-  28 on mobile.
-- Replaced tiny dot particles with a mix of larger snowflake and sparkle glyphs.
-- Added varied particle sizes, opacity, falling speeds, sideways drift, and rotation.
-- Added a gentle cursor-breeze response: nearby flakes glide away from the pointer.
-- Added short-lived snow sparkle bursts on taps and clicks.
-- Kept the snowfall layer pointer-transparent so links, buttons, quiz controls, and
-  other page interactions remain usable.
-- Preserved reduced-motion behavior; the snow effect stays disabled for visitors
-  who request reduced motion.
+Changes in V31:
+- Added 10 newly supplied partner logos: Bank BJB, Yogya Riau Junction, Bagi Kopi, Shafira Corporation, L-Men, Havilla Tea, Le Senteurs, Sucré Pâtissier, Granova, and Keisi Kitchen.
+- Retained the 23 logos already present in V30, bringing the visible portfolio to 33 logos.
+- Normalized all 33 source images into individual WebP assets: transparent/white canvas margins were trimmed where identifiable, while original brand-color backgrounds, artwork, and logo proportions were preserved.
+- Kept a consistent white logo-card treatment, optical centering, and aspect-ratio-preserving image fit; square logos sit centered with balanced whitespace rather than being stretched.
+- Rebuilt the aria-hidden marquee group from the same 33-logo sequence for a seamless continuous loop.
+- Extended marquee timing in proportion to the added logos to keep the leftward movement at a similar calm pace.
+- Updated the portfolio sentence so it refers generally to Opus One clients and partners rather than naming only BCA, BNI, and Hotel Indigo.
 
-REVISION CHECKS
-- JavaScript syntax check with Node.js: passed.
-- CSS stylesheet parse with tinycss2: passed with zero top-level parse errors.
-- Snow initialization count and responsive breakpoint: verified in source.
-- Pointer response is requestAnimationFrame-throttled and uses latest pointer
-  coordinates to avoid queuing redundant layout work.
-- Burst particles self-remove after their animation.
-- Interactive browser testing was attempted, but Chromium navigation to the local
-  preview was blocked by the environment's administrator policy; visual review in
-  a regular browser is recommended before deployment.
-
-REVISION ADDENDUM — 26 NOVEMBER 2026 (MOBILE REFINEMENT — V14)
-----------------------------------------------------------------
-UPDATED
-- Added a final mobile/tablet-only style pass; desktop layout rules were not changed.
-- Refined mobile hero spacing, type sizing, CTA stacking, photo overlap, and section rhythm.
-- Set category feature photo proportions by category (square Gift Set, landscape
-  Hampers Box, wide Hampers Tinggi, and portrait Special Collaboration) so key
-  products are less likely to be cropped on phone screens.
-- Added recommendation category data attributes and responsive image ratios so
-  quiz-result photos follow their own compositions; no scoring or answer logic changed.
-- Reworked mobile Cara Order cards into compact icon-and-copy rows.
-- Tuned partner marquee sizing/speed, FAQ button and accordion touch targets,
-  safe-area insets, floating music button spacing, and quiz dialog scrolling.
-
-REVISION CHECKS
-- JavaScript syntax check with Node.js: passed.
-- CSS parse check with tinycss2: passed with zero rule/declaration errors.
-- HTML parse check: passed; no duplicate IDs.
-- All local HTML asset references resolve.
-- Recommendation image category data attributes match the CSS responsive selectors.
-- New responsive category image selectors cover all four catalogue tabs.
-- Desktop layout declarations were not altered; new layout rules are inside
-  max-width media queries only.
-- Headless Chromium mobile screenshot attempt timed out during browser startup;
-  device visual regression remains recommended in a normal browser or on a phone.
-
-REVISION ADDENDUM — 26 NOVEMBER 2026 (MOBILE HERO IMAGE COMPOSITION — V15)
-----------------------------------------------------------------------------
-UPDATED
-- Reworked only the tablet/phone hero image composition; desktop hero styles remain unchanged.
-- Replaced the tall arched mobile hero image treatment with a clean, rounded editorial photo card.
-- Set the main mobile image to a controlled landscape-like crop with a subtle border and softer shadow.
-- Reduced the secondary wooden-box image to a compact rounded-square inset and moved it to the upper-right of the main photograph, away from the main product focal area.
-- Removed the mobile hero photo caption to reduce visual clutter and preserve breathing room.
-- Tuned hero image width, proportions, and spacing for tablet, common phone, and narrow-phone breakpoints.
-- Preserved the supplied hero photographs, desktop composition, content, quiz logic, and all interactions.
-
-REVISION CHECKS
-- JavaScript syntax check: passed.
-- CSS stylesheet parse check: passed with zero parse errors.
-- HTML parser check: passed.
-- All referenced local image, stylesheet, script, and audio assets resolve.
-- New hero image composition rules are scoped to max-width: 820px, 560px, and 390px media queries; desktop styles are not changed.
-- Interactive browser screenshot could not be completed because local browser navigation returned ERR_BLOCKED_BY_ADMINISTRATOR; final visual review on a phone is recommended before deployment.
+V31 VALIDATION
+---------------
+- Confirmed 33 unique logo cards in the visible marquee and 33 matching cards in the aria-hidden duplicate group.
+- Checked all 33 local normalized logo assets and all local references; no missing assets.
+- HTML parsed successfully.
+- JavaScript syntax checked successfully with Node.js.
+- CSS parsed successfully.
+- ZIP archive integrity checked after packaging.
 
 
-REVISION ADDENDUM — 26 NOVEMBER 2026 (MOBILE ART DIRECTION — V16)
-------------------------------------------------------------------
-UPDATED
-- Reworked phone/tablet styling to carry the desktop editorial visual language
-  into responsive layouts: navy/gold palette, image framing, hairline borders,
-  and structured card layouts.
-- Reintroduced the hero's desktop arch-shaped main image with an overlapping
-  circular secondary product image on mobile; desktop rules remain untouched.
-- Converted the gifting journey into a horizontal swipe-card row, retained the
-  recommendation's image/copy hierarchy, and refined two-column alternatives.
-- Refined catalogue imagery and category information panels, packaging cards,
-  Corporate Gifting cards, partner marquee, Cara Order grid, FAQ accordion,
-  closing CTA, footer, and quiz dialog for touch screens.
-- Added narrow-screen layout fallbacks for buttons, occasion cards, order steps,
-  and recommendation alternatives.
-- All new CSS is limited to max-width 820px, 560px, and 380px breakpoints.
+Changes in V32 — partner logo presentation cleanup:
+- Kept the V31 portfolio set and marquee sequence; no partner names or ordering were changed.
+- Removed prominent square/rectangular source-image backplates from Four Points by Sheraton Bandung, Hilton Bandung, Ivory Hotel, GAIA Hotel, Sushi Tei, Hutanika, Shafira Corporation, Havilla Tea, Le Senteurs, New Hemangini Hotel, and the black-square partner monogram.
+- Converted inverse white-on-color logo artwork to a legible brand-tone mark on the existing white cards, while retaining distinctive colored symbols and fine details wherever present.
+- Cropped Arun Thai Restaurant to its original circular emblem so the blurred square source canvas is no longer visible.
+- Preserved the L-Men diagonal plaque artwork while removing the surrounding black square canvas.
+- Left already-clean full-detail logos (including BCA and BNI) unchanged.
+- Slightly increased the desktop logo-card height and adjusted padding to give naturally stacked wordmarks more room; responsive card sizes remain governed by the existing mobile breakpoints.
+- Rebuilt the logo preview contact sheet for review.
 
-REVISION CHECKS
-- CSS parsed with tinycss2 and HTML parsed with BeautifulSoup.
-- JavaScript syntax checked with Node.js.
-- Duplicate HTML IDs and broken local file references checked.
-- No desktop CSS declarations were modified; V16 rules are appended in scoped
-  mobile/tablet media queries only.
-- Headless Chromium preview remains unavailable in this environment because
-  navigation is blocked with ERR_BLOCKED_BY_ADMINISTRATOR; live device visual
-  confirmation is recommended before deployment.
+V32 VALIDATION
+---------------
+- Confirmed the 33-logo visible marquee and its 33-item aria-hidden duplicate are unchanged from V31.
+- Confirmed all 33 logo asset files exist and all logo src paths resolve locally.
+- HTML parsed successfully.
+- JavaScript syntax checked successfully with Node.js.
+- CSS parsed successfully with tinycss2.
+- Processed transparent logo assets checked for non-empty artwork alpha bounds.
+- ZIP archive integrity checked after packaging.
+
+
+V33 CHANGES — CLIENT LOGO REPLACEMENTS
+--------------------------------------
+- Kept V32 as the design/content base; no other page layout, typography, colors, or interactions were changed.
+- Replaced Four Points by Sheraton Bandung and Hilton Bandung with the user's new high-resolution transparent artwork.
+- Replaced New Hemangini Hotel with the newly supplied H monogram artwork.
+- Replaced Havilla Tea, Bagi Kopi, Le Senteurs, and Boja Eatery & Bar with the user's updated artwork, cleaned for transparent card presentation.
+- Removed Ivory Hotel and Saigon Ngon from both marquee groups and removed their obsolete logo assets.
+- Preserved Noah's Barn Coffeenery, L-Men, and Yogya Riau Junction using the previous available assets as requested.
+- All other logos and the existing one-row marquee layout/continuous leftward animation were retained.
+- Replaced image assets are lossless transparent PNGs; original artwork colors are retained except Havilla's white tagline was changed to warm ink for legibility on white cards.
+
+V33 VALIDATION
+--------------
+- Confirmed visible marquee and aria-hidden loop each contain 31 logos.
+- Confirmed Ivory Hotel and Saigon Ngon are absent from both groups.
+- Confirmed Noah's Barn, L-Men, and Yogya Riau Junction remain present.
+- Confirmed all logo image references resolve locally.
+- HTML parsed successfully; JavaScript syntax checked; CSS parsed with tinycss2.
+- Updated transparent artwork checked for non-empty alpha bounds.
+- ZIP archive integrity checked after packaging.

@@ -1,0 +1,25 @@
+CLIENT PORTFOLIO LOGO NOTES
+
+This portfolio section contains 21 client/partner names supplied by Opus One.
+Existing image assets retained from the previous project: BCA, BNI, and Hotel Indigo Bandung.
+
+Several additional visual marks in assets/images/client-logos/ are typographic or brand-style wordmark treatments prepared for layout consistency because a clear, locally embeddable official logo file could not be confirmed from the public references available during this build. They are not represented as official master logo artwork. Replace these treatments with client-approved source files whenever available.
+
+Public reference pages consulted for brand identification/visual direction include:
+- BRI: https://bri.co.id/ (2025 annual-report brand description)
+- Bank BJB: https://bankbjb.co.id/
+- Bank Mandiri: https://www.bankmandiri.co.id/brandguideline
+- Holiday Inn Bandung Pasteur: https://holidayinnpasteur.wordpress.com/tag/bandung/
+- Bagi Kopi: https://www.bagikopi.id/
+- Shafira Corporation: https://www.shafco.com/
+- Zysku Xena: https://zxena.com/
+- L-Men: https://www.l-men.com/
+- Havilla Tea: https://www.havillatea.com/
+- Le Senteurs: https://lesenteurs.id/
+- Sucre Patissier: https://www.sucrepatissier.co.id/
+- Granova: https://www.granova.id/
+- Sharing Happiness: https://sharinghappiness.org/
+- Interfood: https://www.interfood.co.id/
+- Lumensa Hotel Bandung: https://lumensahotel.com/
+
+All trademarks and logos remain the property of their respective owners. Confirm approval/permission with each client before using their mark in public-facing commercial materials.

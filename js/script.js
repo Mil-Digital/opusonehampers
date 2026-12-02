@@ -10,44 +10,44 @@ const CONFIG = {
   whatsappNumber: "628112340951",
   catalogues: {
     general: {
-      label: "Katalog Natal Resmi",
+      label: "Christmas Catalogue",
       url: "https://drive.google.com/drive/folders/1VM7Fjpm_-Q8R0I4zUT91P7_mW1ZiOiAh?usp=sharing"
     },
-    giftSet: { label: "Katalog Gift Set", url: null },
-    hampersBox: { label: "Katalog Hampers Box", url: null },
-    hampersTinggi: { label: "Katalog Hampers Tinggi", url: null },
-    collaborations: { label: "Katalog Special Collaborations", url: null }
+    giftSet: { label: "Gift Set Catalogue", url: null },
+    hampersBox: { label: "Hampers Box Catalogue", url: null },
+    hampersTinggi: { label: "Tall Hampers Details", url: null },
+    collaborations: { label: "Collaboration Details", url: null }
   }
 };
 
 const QUESTIONS = [
   {
     id: "recipient",
-    title: "Who are you gifting for?",
-    helper: "Pilih hubungan dengan orang yang akan menerima hadiah ini.",
+    title: "Who Will Receive Your Gift?",
+    helper: "Pilih orang atau kelompok yang ingin Anda beri perhatian.",
     options: [
-      ["loved-ones", "Keluarga & Orang Terdekat"],
-      ["friends", "Teman & Orang Spesial"],
-      ["clients", "Mitra Bisnis & Klien"],
-      ["employees", "Karyawan & Tim"]
+      ["loved-ones", "Keluarga & orang terdekat"],
+      ["friends", "Sahabat & orang terkasih"],
+      ["clients", "Klien & mitra bisnis"],
+      ["employees", "Karyawan & tim"]
     ]
   },
   {
     id: "occasion",
-    title: "What’s the occasion?",
-    helper: "Alasan pemberian membantu menentukan kesan hadiah yang paling sesuai.",
+    title: "What Are You Celebrating?",
+    helper: "Pilih momen yang ingin Anda rayakan melalui sebuah hadiah.",
     options: [
-      ["christmas", "Perayaan Natal & Akhir Tahun"],
-      ["client-appreciation", "Apresiasi untuk Klien"],
-      ["employee-appreciation", "Apresiasi untuk Karyawan"],
-      ["personal", "Perayaan Personal"],
-      ["other", "Momen Spesial Lainnya"]
+      ["christmas", "Natal & akhir tahun"],
+      ["client-appreciation", "Apresiasi klien"],
+      ["employee-appreciation", "Apresiasi tim"],
+      ["personal", "Perayaan personal"],
+      ["other", "Momen lainnya"]
     ]
   },
   {
     id: "quantity",
-    title: "How many recipients?",
-    helper: "Perkiraan jumlah sudah cukup untuk membantu kami menyarankan skala hadiah yang tepat.",
+    title: "How Many Gifts Do You Need?",
+    helper: "Perkiraan jumlah penerima membantu kami memahami kebutuhan hadiah Anda.",
     options: [
       ["1-5", "1–5 penerima"],
       ["6-20", "6–20 penerima"],
@@ -57,25 +57,25 @@ const QUESTIONS = [
   },
   {
     id: "style",
-    title: "What kind of gifting experience do you prefer?",
-    helper: "Pilih kesan yang ingin ditinggalkan melalui hadiah tersebut.",
+    title: "What Feeling Would You Like to Share?",
+    helper: "Pilih karakter hadiah yang paling dekat dengan kesan yang ingin Anda sampaikan.",
     options: [
-      ["simple", "Sederhana & Penuh Perhatian"],
-      ["elegant", "Elegan & Berkesan"],
-      ["premium", "Premium & Menonjol"],
-      ["customized", "Kustom & Personal"],
-      ["open", "Terbuka untuk Rekomendasi"]
+      ["simple", "Hangat & penuh perhatian"],
+      ["elegant", "Elegan & berkesan"],
+      ["premium", "Premium & istimewa"],
+      ["customized", "Personal dengan sentuhan khusus"],
+      ["open", "Terbuka untuk rekomendasi"]
     ]
   },
   {
     id: "packaging",
-    title: "Would you like personalized packaging?",
-    helper: "Pilihan ini membantu kami memahami kebutuhan kemasan hadiah Anda.",
+    title: "Which Packaging Would You Prefer?",
+    helper: "Pilih kemasan yang Anda inginkan, atau lihat opsinya bersama tim kami.",
     options: [
-      ["logo", "Logo perusahaan khusus"],
-      ["custom-size", "Kemasan dan ukuran khusus"],
-      ["ready-made", "Kemasan siap pakai"],
-      ["explore", "Ingin melihat pilihan terlebih dahulu"]
+      ["logo", "Logo perusahaan"],
+      ["custom-size", "Ukuran atau kemasan khusus"],
+      ["ready-made", "Pilihan kemasan siap pakai"],
+      ["explore", "Ingin melihat pilihan dahulu"]
     ]
   }
 ];
@@ -84,15 +84,14 @@ const RECOMMENDATIONS = {
   giftSet: {
     key: "giftSet",
     title: "Gift Set",
-    mood: "Thoughtful & Simple",
+    mood: "Thoughtful & Personal",
     catalogueKey: "giftSet",
-    image: "assets/images/recommendation-gift-set-floral-eid.webp",
-    imageAlt: "Opus One floral gift box set with printed decorative sleeve",
+    image: "assets/images/recommendation-gift-set-seruni-arunika-blue.webp",
+    imageAlt: "Opus One Seruni Arunika Blue gift set with blue floral ceramic tableware and packaging",
     imageFit: "cover",
     productFit: false,
-    description: "Pilihan hadiah yang hangat dan personal, sesuai untuk keluarga, teman, atau lingkaran penerima yang lebih terbatas.",
+    description: "Gift Set menghadirkan pilihan tableware terkurasi untuk keluarga, sahabat, atau orang terdekat.",
     packaging: ["Box kardus coklat", "Box printed motif"],
-    verifiedExample: "Contoh visual Gift Set dari Opus One. Pilihan produk, detail kemasan, dan ketersediaan untuk Natal dikonfirmasi langsung oleh tim Opus One."
   },
   hampersBox: {
     key: "hampersBox",
@@ -101,11 +100,10 @@ const RECOMMENDATIONS = {
     catalogueKey: "hampersBox",
     image: "assets/images/recommendation-hampers-box-clear-acrylic.webp",
     imageAlt: "Opus One tableware hampers arranged in a clear acrylic box with a wooden base",
-    imageFit: "contain",
+    imageFit: "cover",
     productFit: false,
-    description: "Pilihan hadiah dengan tampilan lebih istimewa untuk keluarga, klien, mitra bisnis, maupun tim.",
+    description: "Hampers Box menyatukan pilihan tableware dan home living dalam kemasan yang lebih istimewa—sesuai untuk keluarga, klien, mitra bisnis, maupun tim.",
     packaging: ["Box akrilik", "Box kayu kaca", "Box kayu tertutup"],
-    verifiedExample: null
   },
   hampersTinggi: {
     key: "hampersTinggi",
@@ -116,22 +114,20 @@ const RECOMMENDATIONS = {
     imageAlt: "Opus One tall tableware hamper arranged in a woven basket with a yellow ribbon",
     imageFit: "cover",
     productFit: false,
-    description: "Pilihan hadiah premium dengan presentasi yang lebih menonjol untuk momen penting dan bentuk apresiasi istimewa.",
+    description: "Hampers Tinggi menghadirkan presentasi yang lebih menonjol untuk momen apresiasi dan perayaan istimewa.",
     packaging: ["Kemasan tinggi dengan tampilan premium", "Format akhir dikonfirmasi bersama Opus One"],
-    verifiedExample: null
   },
   corporate: {
     key: "corporate",
-    title: "Custom Corporate Hampers",
-    mood: "Customized & Personalized",
+    title: "Corporate Gifting",
+    mood: "Made Distinctly Yours",
     catalogueKey: "general",
     image: "assets/images/recommendation-special-collaboration-sucre.webp",
     imageAlt: "Opus One and Sucre Pâtissier Christmas collaboration gift box",
     imageFit: "cover",
     productFit: false,
-    description: "Pilihan corporate gifting yang fleksibel dan dapat disesuaikan dengan penerima, jumlah hadiah, serta identitas perusahaan.",
+    description: "Untuk kebutuhan perusahaan, pilihan hadiah dapat dibicarakan bersama tim Opus One—mulai dari jumlah, kemasan, hingga identitas brand.",
     packaging: ["Box khusus", "Ukuran khusus", "Logo perusahaan"],
-    verifiedExample: null
   }
 };
 
@@ -201,12 +197,12 @@ function renderQuestion() {
 
   quizTitle.textContent = question.title;
   quizHelper.textContent = question.helper;
-  quizStepLabel.textContent = `Pertanyaan ${state.quizStep + 1} dari ${QUESTIONS.length}`;
+  quizStepLabel.textContent = `Step ${state.quizStep + 1} of ${QUESTIONS.length}`;
   quizPercent.textContent = `${progress}%`;
   quizProgressBar.style.width = `${progress}%`;
   quizBack.disabled = state.quizStep === 0;
   quizContinue.disabled = !selected;
-  quizContinue.textContent = state.quizStep === QUESTIONS.length - 1 ? "Lihat Rekomendasi" : "Lanjutkan";
+  quizContinue.textContent = state.quizStep === QUESTIONS.length - 1 ? "See My Recommendations" : "Continue";
 
   quizOptions.innerHTML = question.options.map(([value, label], index) => `
     <button
@@ -289,7 +285,7 @@ function recommendationReason(recommendation) {
   const style = optionLabel("style", state.answers.style).toLowerCase();
   const packaging = optionLabel("packaging", state.answers.packaging).toLowerCase();
 
-  return `${recommendation.description} Rekomendasi ini mempertimbangkan hadiah untuk ${recipient}, jumlah ${quantity}, serta preferensi ${style}. Pilihan kemasan “${packaging}” juga menjadi pertimbangan untuk langkah berikutnya.`;
+  return `${recommendation.description} Kami mempertimbangkan bahwa hadiah ini ditujukan kepada ${recipient}, dengan perkiraan jumlah ${quantity} dan karakter ${style}. Untuk preferensi kemasan (${packaging}), tim Opus One akan membantu meninjau pilihan yang tersedia. Detail produk dan ketersediaannya akan dikonfirmasi sebelum pemesanan.`;
 }
 
 function renderRecommendation(primaryKey, alternativeKeys) {
@@ -299,44 +295,40 @@ function renderRecommendation(primaryKey, alternativeKeys) {
   state.currentRecommendationKey = primaryKey;
 
   resultGreeting.textContent = isTopMatch
-    ? `Berdasarkan lima jawaban Anda, ${primary.title} menjadi rekomendasi yang paling sesuai. Pilihan produk akhir dan ketersediaannya akan dikonfirmasi bersama Opus One.`
-    : `Anda memilih ${primary.title} sebagai alternatif arah hadiah. Pilihan produk akhir dan ketersediaannya akan dikonfirmasi bersama Opus One.`;
+    ? `${primary.title} menjadi pilihan yang paling selaras dengan kebutuhan hadiah Anda. Tim Opus One siap membantu memastikan detail produk, kemasan, dan ketersediaannya.`
+    : `${primary.title} menjadi pilihan yang ingin Anda pertimbangkan. Tim Opus One siap membantu membahas detail produk, kemasan, dan ketersediaannya.`;
 
   const packagingItems = primary.packaging.map((item) => `<li>${item}</li>`).join("");
-  const verifiedExample = primary.verifiedExample
-    ? `<p class="verified-example">${primary.verifiedExample}</p>`
-    : "";
   const alternatives = alternates.map((item) => `
     <button class="alternative-card" type="button" data-alternative="${item.key}" data-category="${item.key}">
       <img src="${item.image}" alt="" loading="lazy">
-      <span><strong>${item.title}</strong><span>${item.mood}. Pilih sebagai arah hadiah utama Anda.</span></span>
+      <span><strong>${item.title}</strong><span>${item.mood}. Lihat sebagai alternatif untuk momen Anda.</span></span>
     </button>
   `).join("");
 
   recommendationOutput.innerHTML = `
-    <article class="recommendation-card">
+    <article class="recommendation-card recommendation-card--${primary.key}">
       <div class="recommendation-visual ${primary.productFit ? "product-fit" : ""} ${primary.imageFit === "contain" ? "image-contain" : ""}" data-recommendation="${primary.key}">
         <img src="${primary.image}" alt="${primary.imageAlt}">
-        <span class="recommendation-badge">${isTopMatch ? "Rekomendasi Utama" : "Pilihan Anda"}</span>
+        <span class="recommendation-badge">${isTopMatch ? "OUR RECOMMENDATION" : "YOUR SELECTION"}</span>
       </div>
       <div class="recommendation-copy">
         <p class="recommendation-subtitle">${primary.mood}</p>
         <h3>${primary.title}</h3>
         <p class="recommendation-reason">${recommendationReason(primary)}</p>
-        ${verifiedExample}
         <div class="detail-group">
-          <strong>Pilihan Kemasan</strong>
+          <strong>Packaging Options</strong>
           <ul>${packagingItems}</ul>
         </div>
         <div class="result-actions">
-          <button class="button button-navy" type="button" data-result-whatsapp>Tanyakan via WhatsApp</button>
-          <button class="button button-outline" type="button" data-result-catalogue="${primary.catalogueKey}">Lihat Katalog</button>
-          <button class="button button-quiet" type="button" data-retake>Ulangi Kuis</button>
+          <button class="button button-navy" type="button" data-result-whatsapp>Ask via WhatsApp</button>
+          <button class="button button-outline" type="button" data-result-catalogue="${primary.catalogueKey}">View Catalogue</button>
+          <button class="button button-quiet" type="button" data-retake>Retake Quiz</button>
         </div>
       </div>
     </article>
     <div class="alternatives">
-      <h3>Two more directions to consider</h3>
+      <h3>More Ways to Make It Special</h3>
       <div class="alternative-grid">${alternatives}</div>
     </div>
   `;
@@ -355,16 +347,16 @@ function completeQuiz() {
 function buildQuizWhatsAppMessage() {
   const recommendation = RECOMMENDATIONS[state.currentRecommendationKey];
   const lines = [
-    "Halo Opus One, saya sudah mengisi Christmas Gifting Experience dan ingin mendiskusikan rekomendasi hadiah saya.",
+    "Halo tim Opus One, saya telah mencoba Gift Finder dan ingin berkonsultasi mengenai rekomendasi hadiah.",
     "",
-    `Rekomendasi hadiah: ${recommendation.title}`,
+    `Rekomendasi: ${recommendation.title}`,
     `Penerima: ${optionLabel("recipient", state.answers.recipient)}`,
     `Momen: ${optionLabel("occasion", state.answers.occasion)}`,
-    `Jumlah: ${optionLabel("quantity", state.answers.quantity)}`,
-    `Gaya hadiah: ${optionLabel("style", state.answers.style)}`,
+    `Perkiraan jumlah: ${optionLabel("quantity", state.answers.quantity)}`,
+    `Karakter hadiah: ${optionLabel("style", state.answers.style)}`,
     `Preferensi kemasan: ${optionLabel("packaging", state.answers.packaging)}`,
     "",
-    "Mohon kirimkan pilihan dan katalog terbaru yang tersedia. Terima kasih."
+    "Boleh dibantu dengan informasi koleksi, detail, dan ketersediaan yang sesuai? Terima kasih."
   ];
   return lines.join("\n");
 }
@@ -383,7 +375,7 @@ function openCatalogue(key) {
     return;
   }
 
-  openWhatsApp(`Halo Opus One, saya ingin meminta ${destination.label} terbaru. Mohon kirimkan PDF atau tautan katalog yang saat ini tersedia. Terima kasih.`);
+  openWhatsApp(`Halo tim Opus One, saya ingin memperoleh ${destination.label} terbaru. Boleh dibantu dengan tautan katalog dan informasi koleksinya? Terima kasih.`);
 }
 
 function showToast(message) {
@@ -398,7 +390,7 @@ function initializeCatalogueButtons() {
     const destination = CONFIG.catalogues[button.dataset.catalogue];
     if (!destination?.url && button.dataset.catalogue !== "general") {
       button.dataset.catalogueUnavailable = "true";
-      button.setAttribute("title", "Requests the latest catalogue through WhatsApp");
+      button.setAttribute("title", "Request the latest catalogue through WhatsApp");
     }
   });
 }
@@ -438,8 +430,8 @@ function initializeMusic() {
   audio.volume = 0.18;
   audio.addEventListener("error", () => {
     musicToggle.disabled = true;
-    musicLabel.textContent = "Musik Tidak Tersedia";
-    musicToggle.setAttribute("aria-label", "Musik latar tidak tersedia");
+    musicLabel.textContent = "Music Unavailable";
+    musicToggle.setAttribute("aria-label", "Background music unavailable");
   });
 
   musicToggle.addEventListener("click", async () => {
@@ -447,15 +439,15 @@ function initializeMusic() {
       try {
         await audio.play();
         musicToggle.setAttribute("aria-pressed", "true");
-        musicLabel.textContent = "Musik Nyala";
-        showToast("Musik Natal aktif. Gunakan tombol musik kapan saja untuk mematikannya.");
+        musicLabel.textContent = "Music On";
+        showToast("Musik Natal sedang diputar. Tekan tombol Music untuk menghentikannya.");
       } catch (error) {
         showToast("Browser tidak dapat memutar musik latar.");
       }
     } else {
       audio.pause();
       musicToggle.setAttribute("aria-pressed", "false");
-      musicLabel.textContent = "Musik Mati";
+      musicLabel.textContent = "Music Off";
     }
   });
 }
@@ -509,7 +501,7 @@ recommendationOutput.addEventListener("click", (event) => {
     const remaining = state.rankedKeys.filter((key) => key !== newPrimary).slice(0, 2);
     renderRecommendation(newPrimary, remaining);
     document.getElementById("resultTitle").scrollIntoView({ behavior: "smooth", block: "start" });
-    showToast(`${RECOMMENDATIONS[newPrimary].title} menjadi pilihan arah hadiah Anda.`);
+    showToast(`${RECOMMENDATIONS[newPrimary].title} kini menjadi pilihan rekomendasi Anda.`);
     return;
   }
   if (event.target.closest("[data-result-whatsapp]")) {
@@ -534,8 +526,8 @@ document.addEventListener("click", (event) => {
   if (whatsappButton) {
     const context = whatsappButton.dataset.whatsappContext;
     const message = context === "corporate"
-      ? "Halo Opus One, saya ingin mendiskusikan corporate Christmas gifting, termasuk jumlah hadiah serta opsi kustomisasi box, ukuran, dan logo. Mohon kirimkan informasi dan katalog terbaru. Terima kasih."
-      : "Halo Opus One, saya ingin mengetahui lebih lanjut mengenai pilihan Christmas gifting dan katalog terbaru. Terima kasih.";
+      ? "Halo tim Opus One, saya ingin berkonsultasi mengenai corporate gifting, termasuk kebutuhan jumlah, kemasan, ukuran, dan custom branding. Boleh dibantu dengan informasi serta katalog terbaru? Terima kasih."
+      : "Halo tim Opus One, saya ingin mengetahui lebih lanjut mengenai koleksi Christmas gifting dan katalog terbaru. Boleh dibantu dengan informasinya? Terima kasih.";
     openWhatsApp(message);
   }
 });

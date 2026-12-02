@@ -1,6 +1,6 @@
-OPUS ONE — THE CHRISTMAS GIFTING EXPERIENCE
+OPUS ONE — CHRISTMAS GIFTING, THOUGHTFULLY CURATED
 Standalone HTML package
-Prepared: 19 November 2026
+Copywriting revision: 30 November 2026
 
 QUICK START
 -----------
@@ -22,12 +22,14 @@ The landing page follows the supplied Opus One type guideline:
 - Optional highlighted headline lines: Brightwall
 - Body text and interface labels: Poppins
 
-Poppins is loaded from Google Fonts and therefore requires an internet connection
-when the page is viewed. Helvetica Now and Brightwall are referenced by their
-font-family names and will render exactly when those fonts are installed or
-licensed on the visitor's device. This ZIP does not include proprietary font
-files. If the page must render those two faces identically on every device, add
-licensed webfont files and configure @font-face in css/style.css.
+All three supplied font files are converted to WOFF2 and served locally from
+assets/fonts. The page does not depend on Google Fonts or fonts installed on the
+visitor's device. Desktop and mobile reference the same local font files.
+
+Supplied font styles: Helvetica Now Text Bold, Poppins Light, and Brightwall
+Personal Use Only. Please confirm the applicable commercial/web-embedding
+permissions for Helvetica Now and Brightwall before publishing the site for
+commercial use. The files are included here at the user's request.
 
 WHAT IS INCLUDED
 ----------------
@@ -121,13 +123,18 @@ To replace it, save a legally usable WAV file at the same path, or update the
 
 VERIFIED SOURCE NOTES
 ---------------------
-Verified against official pages on 19 November 2026:
+Reviewed against official pages on 30 November 2026:
 
 Official website:
   https://opusone.id/
 
 Official Instagram destination:
   https://www.instagram.com/opusone.id/
+
+Note: the Instagram profile URL was confirmed, but Instagram post content could
+not be fetched by the browsing environment during the V28 copy review. The
+accessible official website and link-in-bio page were used as the primary
+written brand references.
 
 Official link-in-bio page and current catalogue destination:
   https://opusone.id/link-in-bio/
@@ -250,3 +257,31 @@ V16 — MOBILE ART DIRECTION (26 NOVEMBER 2026)
   footer for touch screens.
 - Added smaller-phone fallbacks for narrow widths; all V16 rules are scoped to
   max-width media queries so desktop styling is unchanged.
+
+CARA ORDER VISUAL REWORK (V21)
+------------------------------
+- Replaced the four equal-width bordered cards with an editorial split layout:
+  an independent Cara Order introduction on the left and a connected four-step
+  timeline on the right.
+- Removed the corner sequence numbers and card-style surfaces so the section
+  no longer follows the generic four-card ordering template.
+- Kept the original four ordering steps, descriptions, and line icons.
+- Added a fine vertical connector behind the icon medallions, gold hairline
+  separators, and a subtle navy/gold background treatment aligned with Opus One.
+- On mobile, the split composition naturally stacks into a vertical timeline
+  while keeping the same visual language and readable touch-sized icons.
+- Other sections, quiz scoring, images, fonts, music, snowfall, and desktop/mobile
+  rules outside Cara Order remain unchanged.
+
+
+COPYWRITING & BRAND VOICE (V28)
+--------------------------------
+- Reworked visible landing-page copy, buttons, quiz prompts, result messages,
+  WhatsApp messages, catalogue labels, and accessibility labels.
+- English is used for headlines, section titles, and action buttons; Indonesian
+  is used for explanatory copy, quiz choices, and customer guidance.
+- The writing direction follows Opus One's official themes: warm and colorful
+  homes, curated tableware and home living, and the values Chic, Caring, Classy.
+- Instagram profile posts could not be fetched by the browsing environment;
+  the official website and official link-in-bio page were used as the accessible
+  brand references.
